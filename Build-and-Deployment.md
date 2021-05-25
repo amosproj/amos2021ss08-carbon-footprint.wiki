@@ -23,12 +23,25 @@ All the information that is essential to the build and deployment process is unf
   * Run yarn install to install all used dependencies
   * Run yarn start to start the development server
 
-##Setup and start of the Backend is described here
+## Setup and start of the Backend 
+ - It is recommended to launch the backend in Visual Studio via IIS Express. The launch settings can be found in the launchSettings.json file in the [/Properties](/backend/backend/properties) folder.
+- The launch settings specify the base URL for the REST-API of the backend. Currently these are "http://localhost:16294" (without SSL) and "https://localhost:44323" (with SSL).
+These are determined by the key/value pairs with the keys "applicationUrl" and "sslPort" in the launchSettings.json
+- The route of the proxy is determined in the Route annotation in the SimaProController.cs file. Currently the full URLs of the backend proxy for the SimaPro API is "https://localhost:44323/SimaPro/api".
+- Once the Solution is running you can send requests to it via Postman, or use it to proxy incoming requests from the frontend. 
+
 
 ## Debugging
         TBD
 ## Testing
-         TBD
+Frontend:TBD
+Backend: Existing unit tests can be found, modified, and via the Test Project.
+
 ## CI/CD
-Currently there is no real deployment planned as this project is a proof-of-concept to show the end-to-end process of the described project.
+Frontend:
+Currently, there is no real deployment planned as this project is a proof-of-concept to show the end-to-end process of the described project.
 However, a CI pipeline running implemented tests and building the software to allow fast feedback to the software developers when implementing features is in place.
+
+Backend:
+- The CI pipeline for the backend is configured in Github Actions as "Backend CI".
+- The CI pipeline will execute the unit tests from the Test Project.
