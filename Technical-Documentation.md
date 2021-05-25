@@ -1,13 +1,18 @@
 - [1. Introduction](#1-introduction)
 - [2. Project Mission](#2-project-mission)
 - [3. Project Plan](#3-project-plan)
-  * [4. Team Members](#4-team-members)
-  * [4.1. Roles and Responsibilities](#41-roles-and-responsibilities)
-  * [3.4. Develop draft specifications of each module](#34-develop-draft-specifications-of-each-module)
-- [4. Conclusion](#4-conclusion)
-- [5. References](#5-references)
+- [4. Software Architecture](#4-software-architecture)
+  * [4.1 Definitions, Acronyms and Abbreviations](#41-definitions--acronyms-and-abbreviations)
+  * [4.2 Architecture Overview](#42-architecture-overview)
+    + [4.2.1 Runtime Components](#421-runtime-components)
+    + [4.2.2 Code Components](#422-code-components)
+- [5. Technology Overview](#5-technology-overview)
+  * [5.1 Technology Stack](#51-technology-stack)
+- [6. Team Members](#6-team-members)
+  * [6.1. Roles and Responsibilities](#61-roles-and-responsibilities)
+- [7. Significant milestones](#7-significant-milestones)
+- [8. Conclusion](#8-conclusion)
 
-Author's names: Parham Gandomkar, Irem Toroslu, Sai Varun Varanasi
 
 # 1. Introduction
 
@@ -67,6 +72,15 @@ This code component diagram consists of two main nodes, which are the “web app
 | API  | SimaPro   |   |
 |  Database | MongoDB  | 4.2  |
 
+## 5.2 Technology Summary
+
+The UI/UX design for the project is being done in Figma. This enables the developers to come up with different design prototypes and finalize the most attractive design before starting to work on the front end part of the website. 
+
+For the front end development React native framework is chosen as it enables the simultaneous creation of the web application and the mobile version at the same time.
+
+Express Js is chosen for developing the back end components. This enables easy interaction between the front end and the back end components easily.
+
+
 <!-- ---------------------------------------------  -->	
 # 6. Team Members
 Ehsan Olyaee, Michael Scheiderer, Parham Gandomkar, Irem Toroslu, Martin Wagnar, Sai Varun Varanasi, Julian Oelhaf, Mani Anand, Martin Dürsch
@@ -89,7 +103,7 @@ Mani Anand
 Martin Dürsch,
 Sai Varun Varanasi
 
-## 5.4. Significant milestones 
+# 7. Significant milestones 
 - Research about which web technology do we have to use 21, Apr
 - Logo design 21, Apr 
 - Basic UI design 21, Apr
@@ -107,12 +121,7 @@ Sai Varun Varanasi
 - Mid project release 26, May
 - Final release  July,15 
 
-# 4. Conclusion 
+# 8. Conclusion 
 In this study, the website deployed in this project executes a carbon footprint visualization with the help of the developed algorithms where the system is developed by using open structure software and writing authentic libraries. 
 
 The designed algorithm performs the visualization process by detecting the data derived from an existing cloud service API. The product and related model information derived from Sigma Pro are combined under simulation medium by using React.js frontend and .NET backend. HTTP queries are used to receive data from the API which is then processed in the frontend. According to these data derived, the carbon footprint visualization process is executed.
-
-# 5. References
-
-The structure of this Technical documentation is based on: https://web.mit.edu/course/21/21.guide/elemtech.htm
-
