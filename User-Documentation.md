@@ -1,4 +1,15 @@
-## Carbon Footprint Visualization
+- [1 Introduction](#1-introduction)
+  * [1.1 Scope and Purpose](#11-scope-and-purpose)
+- [2 Process Overview](#2-process-overview)
+  * [2.1 Software tools requirements](#21-software-tools-requirements)
+  * [2.2 Running the code](#22-running-the-code)
+    + [2.2.1 Running Backend code](#221-running-backend-code)
+    + [2.2.2 Running Frontend Code](#222-running-frontend-code)
+- [3 Workflow](#3-workflow)
+  * [3.1 Choosing products from categories](#31-choosing-products-from-categories)
+  * [3.2 Comparing models of a product](#32-comparing-models-of-a-product)
+
+
 # 1 Introduction
 ## 1.1 Scope and Purpose
 Carbon footprint is a research subject that is active in recent years.  The goal of this project is to furnish support to our users by providing a tool for them to visualize their solutions and to help them speed up their business while meeting global challenges such as urbanization, demographic change, climate change, and resource scarcity.
@@ -24,12 +35,10 @@ Import the project code from GitHub repository:
 
 Source:
 HTTPS:
-
-https://github.com/amosproj/amos-ss2021-carbon-footprint.git
+`https://github.com/amosproj/amos-ss2021-carbon-footprint.git`
 
 SSH:
-
-git@github.com:amosproj/amos-ss2021-carbon-footprint.git
+`git@github.com:amosproj/amos-ss2021-carbon-footprint.git`
 
 
 
@@ -37,19 +46,20 @@ git@github.com:amosproj/amos-ss2021-carbon-footprint.git
 * Import the code into the visual studio.
 * Double click on the CarbonFootPrintVisualization.sln in the backend folder to extract the backend code.
 
-
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Backend%20code%20import.png]]
 
 
 * Run the code on the “IIS Express” server.
 
- [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Backend%20code%20run.png]]
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Backend%20code%20run.png]]
 
 ### 2.2.2 Running Frontend Code 
 * Import the code into the visual studio code.
+
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Frontend%20code%20import.png]]
 
 * Open new terminal
+
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Frontend%20code%20running.png]]
 
 * Navigate to the frontend folder and run the following commands.
