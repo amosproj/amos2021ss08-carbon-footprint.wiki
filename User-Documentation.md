@@ -35,7 +35,7 @@ git@github.com:amosproj/amos-ss2021-carbon-footprint.git
 Import the code into the visual studio.
 Double click on the CarbonFootPrintVisualization.sln in the backend folder to extract the backend code.
 
-![Importing back-end code](amos-ss2021-carbon-footprint/wiki-images/Backend code import.png)
+![Importing back-end code](/wiki-images/Backend code import.png)
 
 
 Run the code on the “IIS Express” server.
