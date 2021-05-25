@@ -24,12 +24,13 @@ To meet these objectives, a culture will be maintained and further developed in 
 
 A carbon footprint visualization tool is being developed as a web application. It is used to visualize the carbon footprint of machinery/production environments (scenario) under different circumstances. This web application allows users to select different predefined scenarios and visualize the results. The results can then be saved, compared and shared.
 	
-	
-## 4. Team Members
+# 4.Software Architecture	
+
+# 5. Team Members
 Ehsan Olyaee, Michael Scheiderer, Parham Gandomkar, Irem Toroslu, Martin Wagnar, Sai Varun Varanasi, Julian Oelhaf, Mani Anand, Martin Dürsch
 
 
-## 4.1. Roles and Responsibilities
+## 5.1. Roles and Responsibilities
 Product owners: 
 Ehsan Olyaee,
 Michael Scheiderer
@@ -46,7 +47,7 @@ Mani Anand
 Martin Dürsch,
 Sai Varun Varanasi
 
-## 3.4. Develop draft specifications of each module
+## 5.4. Significant milestones 
 - Research about which web technology do we have to use 21, Apr
 - Logo design 21, Apr 
 - Basic UI design 21, Apr
