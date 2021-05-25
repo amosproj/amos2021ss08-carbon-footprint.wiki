@@ -22,7 +22,7 @@ To meet these objectives, a culture will be maintained and further developed in 
 
 # 3. Project Plan
 
-We are designing a carbon footprint visualization tool as a web application. It is used to visualize the carbon footprint of machinery/production environments (scenario) under different circumstances. This web application allows users to select different predefined scenarios and visualize the results. The results can then be saved, compared and shared.
+A carbon footprint visualization tool is being developed as a web application. It is used to visualize the carbon footprint of machinery/production environments (scenario) under different circumstances. This web application allows users to select different predefined scenarios and visualize the results. The results can then be saved, compared and shared.
 	
 	
 ## 4. Team Members
