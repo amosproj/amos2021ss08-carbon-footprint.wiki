@@ -28,7 +28,7 @@ Carbon footprint is a research  subject that is active in recent years. The goal
 
 
 # 2. Background
-Previously one solution to estimate carbon was to… but now we are trying to do this by … 
+Some of the solutions proposed to prevent the carbon emission and deployed by the developers........
 
 # 3. Theory
 To prevent pollution and continually reduce the environmental impact of our activities and then protect the environment for future generations.
