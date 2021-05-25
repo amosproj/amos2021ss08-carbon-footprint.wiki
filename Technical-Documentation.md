@@ -1,5 +1,5 @@
-- [Technical Documentation](#technical-documentation)
-  * [Project name: Carbon footprint visualization](#project-name--carbon-footprint-visualization)
+# Technical Documentation 
+
 - [1. Introduction](#1-introduction)
 - [2. Background](#2-background)
 - [3. Theory](#3-theory)
@@ -11,10 +11,6 @@
   * [5.4. Develop draft specifications of each module](#54-develop-draft-specifications-of-each-module)
 - [6. Conclusion](#6-conclusion)
 - [7. References](#7-references)
-
-# Technical Documentation 
-
-## Project name: Carbon footprint visualization 
 
 Author's names: Parham Gandomkar, Irem Toroslu , Sai Varun Varanasi
 
