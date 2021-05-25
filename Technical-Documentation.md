@@ -59,10 +59,13 @@ This code component diagram consists of two main nodes, which are the “web app
 |   |React native web    | 0.13.12  |
 |   | HTML  |   |
 |   | CSS  |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
+|   |  w3.css |  4.15.0 |
+| Back end  | Typescript  | 4.0  |
+|  Back end Framework | .NET 5   | 5.0.0  |
+|   |  AspNetCore.Proxy | 4.2.0  |
+|   |  Newtonsoft.Json |  13.0.1  |
+| API  | SimaPro   |   |
+|  Database | MongoDB  | 4.2  |
 
 <!-- ---------------------------------------------  -->	
 # 5. Team Members
