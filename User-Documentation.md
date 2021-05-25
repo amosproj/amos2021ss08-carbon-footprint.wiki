@@ -48,6 +48,8 @@ SSH:
 
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Backend%20code%20import.png]]
 
+* Right-click on the backend project and click on Manage User secrets. Which opens Secrets.json add the following and save the file.
+
 
 * Run the code on the “IIS Express” server.
 
