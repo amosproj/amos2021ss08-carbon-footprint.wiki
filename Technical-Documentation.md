@@ -1,5 +1,3 @@
-# Technical Documentation 
-
 - [1. Introduction](#1-introduction)
 - [2. Background](#2-background)
 - [3. Theory](#3-theory)
