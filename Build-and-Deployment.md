@@ -1,75 +1,13 @@
-Carbon Footprint Visualization
-Software Build and Deployment Document
+# Carbon Footprint Visualization
+## Software Build and Deployment Document
 
+# Introduction
 
-
-
-Revision Control
-
-Version
-Author
-Changes
-Reviewed by
-1.0
-Mani Anand
-Initial Draft
-
-
-1.0.1
-Mani Anand
-Added 
-
-
-1.0.2
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Table of Contents
-1 Introduction	
-2 Project Repository
-3 Build Process
-4 Debugging
-5 Testing
-6 CI/CD
-
-
-
-
-
-
-
-
-
-
-
-Introduction
-
-This document describes how to build and deploy an application to visualize, compare and analyze the impacts such as global warming, ozone layer depletion, acidification, etc that come from the production, use, and end-of-life of a product or service.The carbon footprint is calculated in the application which helps the customers to understand the impacts and risks associated with it.
+This document describes how to build and deploy an application to visualize, compare and analyze the impacts such as global warming, ozone layer depletion, acidification, etc that come from the production, use, and end-of-life of a product or service. The carbon footprint is calculated in the application which helps the customers to understand the impacts and risks associated with it.
 All the information that is essential to the build and deployment process is unfolded: how to build and verify the various deliverables, library dependencies, how to install and run the software, and the system requirements.
 
 
-
-
-
-
-
-
-
-
-
-
-Project Repository
+# Project Repository
 
 Base Folder : /src
 /assets:
@@ -98,12 +36,7 @@ products, solutions, services
 details
 settings
 
-
-
-
-
-
-Current Dependencies:
+# Current Dependencies:
 react-hook-form
 form handling
 react-jss
@@ -122,7 +55,7 @@ axios
 frontend and backend connection
 
 
-Build Process
+# Build Process
 To setup and start the Frontend
   Clone the current project
  In a CLI navigate to the frontend folder
