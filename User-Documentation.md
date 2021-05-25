@@ -37,6 +37,7 @@ Double click on the CarbonFootPrintVisualization.sln in the backend folder to ex
 
 ![Importing back-end code](/wiki-images/Backend code import.png)
 <img src="/wiki-images/Backend code import.png">
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Backend%20code%20import.png]]
 
 
 Run the code on the “IIS Express” server.
