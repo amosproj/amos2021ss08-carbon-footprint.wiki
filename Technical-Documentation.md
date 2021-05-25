@@ -54,7 +54,7 @@ The project is to design a carbon footprint visualization tool in which it is us
  
 	
 	
-## 5.2. Team Members :
+## 5.2. Team Members
 Ehsan Olyaee,
 Michael Scheiderer,
 Parham Gandomkar, 
