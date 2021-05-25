@@ -57,31 +57,17 @@ Table of Contents
 
 Introduction
 
-This document describes how to build and deploy an application to visualize, compare and analyze the impacts such as global warming, ozone layer depletion, acidification, etc that come from the production, use, and end-of-life of a product or service.The carbon footprint is calculated in the application which helps the customers to understand the impacts and risks associated with it.
+This document describes how to build and deploy an application to visualize, compare and analyze the impacts such as global warming, ozone layer depletion, acidification, etc that come from the production, use, and end-of-life of a product or service. The carbon footprint is calculated in the application which helps the customers to understand the impacts and risks associated with it.
 All the information that is essential to the build and deployment process is unfolded: how to build and verify the various deliverables, library dependencies, how to install and run the software, and the system requirements.
-
-
-
-
-
-
-
-
-
-
 
 
 Project Repository
 
 Base Folder : /src
-/assets:
- /icons: SVGs icons other assets (i.e. images)
-/components:
-generic components, or components that will be used by multiple routes i.e.: form components, tables, cards
-/hooks: 
-every hook should be in this folder, and its name should start with the prefix "use": i.e.: useSidebar, useQuery, etc.
-/interface: 
-every functionality that handles communication between front-end and back-end i.e.: getting data for the charts, getting products, etc.
+/assets: /icons: SVGs icons other assets (i.e. images)
+/components: generic components, or components that will be used by multiple routes i.e.: form components, tables, cards
+/hooks: every hook should be in this folder, and its name should start with the prefix "use": i.e.: useSidebar, useQuery, etc.
+/interface: every functionality that handles communication between front-end and back-end i.e.: getting data for the charts, getting products, etc.
 /resources:
 slugs.js: a list of the routes that will be used in the app
 theme.js: an object with the theme structure, colors, typographies.
