@@ -6,7 +6,7 @@
 - [4. Design Criteria](#4-design-criteria)
 - [5. Work Plan](#5-work-plan)
   * [5.1. Description of Project](#51-description-of-project)
-  * [5.2. Team Members :](#52-team-members--)
+  * [5.2. Team Members](#52-team-members--)
   * [5.3. Tasks, Assignments](#53-tasks--assignments)
   * [5.4. Develop draft specifications of each module](#54-develop-draft-specifications-of-each-module)
 - [6. Conclusion](#6-conclusion)
