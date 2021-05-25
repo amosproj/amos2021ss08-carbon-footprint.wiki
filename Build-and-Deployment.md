@@ -108,13 +108,13 @@ Backend:
 
 
 # Build Process
-## To setup and start the Frontend
+## Setup and start the Frontend
   * Clone the current project
   * In a CLI navigate to the frontend folder
   * Run yarn install to install all used dependencies
   * Run yarn start to start the development server
 
-## Setup and Start of the Backend 
+## Setup and start of the Backend 
  - It is recommended to launch the backend in Visual Studio via IIS Express. The launch settings can be found in the launchSettings.json file in the [/Properties](/backend/backend/properties) folder.
 - The launch settings specify the base URL for the REST-API of the backend. Currently these are "http://localhost:16294" (without SSL) and "https://localhost:44323" (with SSL).
 These are determined by the key/value pairs with the keys "applicationUrl" and "sslPort" in the launchSettings.json
