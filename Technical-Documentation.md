@@ -18,7 +18,7 @@ Date of publication: 25-05-2021
 
 # 1. Introduction
 
-Carbon footprint is a research  subject that is active in recent years. The goal of this project is to furnish support to our customers by providing a comprehensive architectural overview of the Carbon Footprint Visualizationtool for them to visualize their solutions themselves to help them to speed up their business while meeting global challenges such as urbanization, demographic change, climate change, and resource scarcity.
+Carbon footprint has been an important subject that is active in recent years. The goal of this project is to furnish support to our customers by providing a comprehensive architectural overview of the Carbon Footprint Visualizationtool for them to visualize their solutions themselves to help them to speed up their business while meeting global challenges such as urbanization, demographic change, climate change, and resource scarcity.
 
 
 # 2. Background
