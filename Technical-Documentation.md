@@ -1,7 +1,7 @@
 Technical Documentation 
 
 
-Project’s name: Carbon footprint visualization 
+Project name: Carbon footprint visualization 
 
 
 Author's names: Parham Gandomkar, Irem Toroslu , Sai Varun Varanasi
@@ -45,7 +45,7 @@ service API.
  
 	
 	
-5.2. Team Members 
+5.2. Team Members :
 	Ehsan Olyaee,
 	Michael Scheiderer,
 	Parham Gandomkar, 
@@ -61,12 +61,15 @@ service API.
 	Product owners: 
 	Ehsan Olyaee,
 	Michael Scheiderer
+
+
 	Frontend developers:
 	Parham Gandomkar, 
 	Irem Toroslu,
 	Martin Wagner,
         Julian Oelhaf,
 	Mani Anand
+
         Backend developers: 
 	Martin Dürsch,
 	Sai Varun Varanasi
