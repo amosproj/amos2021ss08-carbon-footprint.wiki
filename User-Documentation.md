@@ -66,7 +66,7 @@ Once both the frontend and backend codes are running all the functionalities of 
 
 # 3 Workflow
 ## 3.1 Choosing products from categories 
-Choose the category of product from the side navigation bar. The products/Services/Solutions under the chosen category can be selected from here.
+* Choose the category of product from the side navigation bar. The products/Services/Solutions under the chosen category can be selected from here.
 
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/product%20categories.png]]
 
@@ -74,10 +74,10 @@ Choose the category of product from the side navigation bar. The products/Servic
 
 ## 3.2 Comparing models of a product
 
-The different models of a specific model can be compared using the Details module. The results can be visualized and can be exported as a PDF (work under progress) from here.
+* The different models of a specific model can be compared using the Details module. The results can be visualized and can be exported as a PDF (work under progress) from here.
 
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Product%20selection.png]]
 
-Click on “compare” to compare the emissions of the two models. Choose the two models that need to be compared from the drop-down.
+* Click on “compare” to compare the emissions of the two models. Choose the two models that need to be compared from the drop-down.
 
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Product%20compare.png]]
