@@ -7,7 +7,7 @@
 - [5. Work Plan](#5-work-plan)
   * [5.1. Description of Project](#51-description-of-project)
   * [5.2. Team Members](#52-team-members--)
-  * [5.3. Tasks/Assignments](#53-tasks--assignments)
+  * [5.3. Roles and Responsibilities](#53-Roles--and--Responsibilities)
   * [5.4. Develop draft specifications of each module](#54-develop-draft-specifications-of-each-module)
 - [6. Conclusion](#6-conclusion)
 - [7. References](#7-references)
@@ -66,7 +66,7 @@ Mani Anand,
 Martin Dürsch
 
 
-## 5.3. Tasks/Assignments
+## 5.3. Roles and Responsibilities
 Product owners: 
 Ehsan Olyaee,
 Michael Scheiderer
