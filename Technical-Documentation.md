@@ -24,7 +24,8 @@ Date of publication: 25-05-2021
 
 # 1. Introduction
 
-Carbon footprint is a research  subject that is active in recent years. The goal of this project is to furnish support to our customers by providing a tool for them to visualize their solutions themselves  to help them to speed up their business while meeting global challenges such as urbanization, demographic change, climate change, and resource scarcity.
+Carbon footprint is a research  subject that is active in recent years. The goal of this project is to furnish support to our customers by providing a comprehensive architectural overview of the Carbon Footprint Visualizationtool for them to visualize their solutions themselves to help them to speed up their business while meeting global challenges such as urbanization, demographic change, climate change, and resource scarcity.
+
 
 # 2. Background
 Previously one solution to estimate carbon was to… but now we are trying to do this by … 
@@ -48,11 +49,8 @@ In addition, the system should, if possible, possess the following additional fe
 
 # 5. Work Plan
 ## 5.1. Description of Project
-The project is to design a web site to visualize the carbon footprint of some
-machinery / production environments (scenario) under different circumstances
-(calculations). The scenarios (basic setup) and the calculations (use of different
-materials for the scenario) are predefined and provided through an existing cloud
-service API.
+
+The project is to design a carbon footprint visualization tool in which it is used to visualize the carbon footprint of machinery / production environments (scenario) under different circumstances. This web application allows users to select different predefined scenarios and visualize the results. The results can then be saved, compared and shared.
  
 	
 	
