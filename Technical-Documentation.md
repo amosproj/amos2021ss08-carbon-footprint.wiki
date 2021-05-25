@@ -25,29 +25,29 @@ To meet these objectives, a culture will be maintained and further developed in 
 A carbon footprint visualization tool is being developed as a web application. It is used to visualize the carbon footprint of machinery/production environments (scenario) under different circumstances. This web application allows users to select different predefined scenarios and visualize the results. The results can then be saved, compared and shared.
 
 <!-- ---------------------------------------------  -->	
-# 4.Software Architecture
-## 1.3 Definitions, Acronyms and Abbreviations
+# 4. Software Architecture
+## 4.1 Definitions, Acronyms and Abbreviations
 - SimaPro - SimaPro application programming interface(API)
 - CSS - 	Cascading Style Sheets
 - HTML - 	HyperText Markup Language
 - HTTP -	Hypertext Transfer Protocol 
 
-# 3.Architecture Overview
-## 3.1 Runtime Components
+## 4.2 Architecture Overview
+### 4.2.1 Runtime Components
 
 ![Diagram of Runtime Components](https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/runtimeComponents.png?raw=true)
 
-The main component of this diagram is the “Visualization App”, which consists of some subcomponents. This main component receives as an input, a selected scenario from the user, which the component “Scenario Manager” has provided. As the user submits the scenario, the “Requestable” interface will be called in the component “Request Manger”. This component will send the scenario to the server. Once the server responds to the request, the “visualizable” interface will be called. “Display Calculation” component will implement this interface and show the result to the user. If the user wants to export the visualization results, the “Reportable” interface will be called and the “SendResult” component will send the visualization report as an email to the output port.
+The main component of this diagram is the “Visualization App”, which consists of some subcomponents. This main component receives as an input, a selected scenario from the user, which the component “Scenario Manager” has provided. As the user submits the scenario, the “Requestable” interface will be called in the component “Request Manager”. This component will send the scenario to the server. Once the server responds to the request, the “visualizable” interface will be called. The “Display Calculation” component will implement this interface and show the result to the user. If the user wants to export the visualization results, the “Reportable” interface will be called and the “SendResult” component will send the visualization report as an email to the output port.
 
 
-3.2 Code Components
+### 4.2.2 Code Components
 
 ![Diagram of the Code Components](https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/codeComponents.png?raw=true)
 
-This code component diagram consists of two main nodes, which are the “web application” and the “server”. The web application will interact with the server by HTTP protocol. The runtime environment of the web application is “Javascript”. CSS and HTML files will be deployed on web application to create the “user Interface”. “Bootstrap” as a framework will be also deployed on CSS. “Javascript” files will connect the web and server together and also define the logic of an app using a framework called “react native”. Node is a runtime environment for executing javascript code outside of a browser. With node we can build a web server that responds to the http requests. Express is the framework for building restful APIs. MongoDB is a database management system for storing the data.
+This code component diagram consists of two main nodes, which are the “web application” and the “server”. The web application will interact with the server by HTTP protocol. The runtime environment of the web application is “Javascript”. CSS and HTML files will be deployed on web application to create the “user Interface”. “Bootstrap” as a framework will be also deployed on CSS. “Javascript” files will connect the web and server together and also define the logic of an app using a framework called “react native”. Node is a runtime environment for executing javascript code outside of a browser. With node, we can build a web server that responds to HTTP requests. Express is the framework for building restful APIs. MongoDB is a database management system for storing the data.
 
-4.Technology Overview
-4.1Technology Stack
+# 5. Technology Overview
+## 5.1 Technology Stack
 
 
 |Component   | Technology/Tools |Version   |
@@ -68,11 +68,11 @@ This code component diagram consists of two main nodes, which are the “web app
 |  Database | MongoDB  | 4.2  |
 
 <!-- ---------------------------------------------  -->	
-# 5. Team Members
+# 6. Team Members
 Ehsan Olyaee, Michael Scheiderer, Parham Gandomkar, Irem Toroslu, Martin Wagnar, Sai Varun Varanasi, Julian Oelhaf, Mani Anand, Martin Dürsch
 
 
-## 5.1. Roles and Responsibilities
+## 6.1. Roles and Responsibilities
 Product owners: 
 Ehsan Olyaee,
 Michael Scheiderer
