@@ -4,7 +4,7 @@ The Carbon Footprint Visualization Tool is used to visualize the carbon footprin
 
 We are developing the entire system with React Frontend and .NET backend. You can find further details about the project in the associated documents.
 1. [User Documentation](https://github.com/amosproj/amos-ss2021-carbon-footprint/wiki/User-Documentation)
-2. [Build/Deployment Documentation](https://github.com/amosproj/amos-ss2021-carbon-footprint/wiki/Build-and-Deployment)
+2. [Build/Deployment Documentation](https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/README.md)
 3. [Technical Documentation](https://github.com/amosproj/amos-ss2021-carbon-footprint/wiki/Technical-Documentation)
 
 
