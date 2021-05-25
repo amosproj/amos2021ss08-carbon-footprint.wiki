@@ -18,11 +18,12 @@ All the information that is essential to the build and deployment process is unf
 
 # Build Process
 ## To setup and start the Frontend
-  Clone the current project
- In a CLI navigate to the frontend folder
- Run yarn install to install all used dependencies
-  Run yarn start to start the development server
-	Setup and start of the Backend is described here
+  * Clone the current project
+  * In a CLI navigate to the frontend folder
+  * Run yarn install to install all used dependencies
+  * Run yarn start to start the development server
+
+##Setup and start of the Backend is described here
 ## Debugging
         TBD
 ## Testing
