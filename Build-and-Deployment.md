@@ -1,6 +1,17 @@
 # Carbon Footprint Visualization
 ## Software Build and Deployment Document
 
+- [Introduction](#introduction)
+- [Project Repository](#project-repository)
+- [Current Dependencies:](#current-dependencies-)
+- [Build Process](#build-process)
+  * [Setup and start the Frontend](#setup-and-start-the-frontend)
+  * [Setup and start of the Backend](#setup-and-start-of-the-backend)
+    + [General](#general)
+    + [Launching](#launching)
+  * [Testing](#testing)
+  * [CI/CD](#ci-cd)
+
 # Introduction
 
 This document describes how to build and deploy an application to visualize, compare and analyze the impacts such as global warming, ozone layer depletion, acidification, etc that come from the production, use, and end-of-life of a product or service. The carbon footprint is calculated in the application which helps the customers to understand the impacts and risks associated with it.
@@ -52,59 +63,50 @@ All the information that is essential to the build and deployment process is unf
 
 ### base folder: [/backend](/backend):
 
--: Includes the git files, Solution.sln, and a [project] folder for every [project].csproj.
+Includes the git files, Solution.sln, and a [project] folder for every [project].csproj.
 
- **/backend**:
- includes the general source code files for the backend project.
+*  **/backend**:
+  includes the general source code files for the backend project.
 
-  **/backend/Controllers**:
- includes source code files of the REST-API controllers that receive and handle the incoming HTTP requests.
+*   **/backend/Controllers**:
+  includes source code files of the REST-API controllers that receive and handle the incoming HTTP requests.
 
- **/backend/Security**:
- includes source code files that handle security-related issues.
+*  **/backend/Security**:
+  includes source code files that handle security-related issues.
 
- **/backend/Properties**:
- includes the launch settings.
+*  **/backend/Properties**:
+  includes the launch settings.
 
- **/Test**:
- includes the source code files of the unit test project for the backend.
+*  **/Test**:
+  includes the source code files of the unit test project for the backend.
 
 # Current Dependencies:
 
-Frontend:
+**Frontend**:
 
-[react-hook-form](https://www.npmjs.com/package/react-hook-form): form handling.
+- [react-hook-form](https://www.npmjs.com/package/react-hook-form): form handling.
 
-[react-jss](https://www.npmjs.com/package/react-jss): styles.
+- [react-jss](https://www.npmjs.com/package/react-jss): styles.
 
-[react-router-dom](https://www.npmjs.com/package/react-router-dom): routing.
+- [react-router-dom](https://www.npmjs.com/package/react-router-dom): routing.
 
-[simple-flexbox](https://www.npmjs.com/package/simple-flexbox): flexbox utility.
+- [simple-flexbox](https://www.npmjs.com/package/simple-flexbox): flexbox utility.
 
-[react-grid-system](https://www.npmjs.com/package/react-grid-system): page layout
+- [react-grid-system](https://www.npmjs.com/package/react-grid-system): page layout
 
-[react-apexcharts](https://www.npmjs.com/package/react-apexcharts): pie and column chart
+- [react-apexcharts](https://www.npmjs.com/package/react-apexcharts): pie and column chart
 
-[axios](https://www.npmjs.com/package/axios): frontend and backend connection
+- [axios](https://www.npmjs.com/package/axios): frontend and backend connection
 
-Backend:
+**Backend**:
 
-[Newtonsoft.Json](https://www.nuget.org/packages/Newtonsoft.Json/): JSON handling.
+- [Newtonsoft.Json](https://www.nuget.org/packages/Newtonsoft.Json/): JSON handling.
 
-[AspNetCore.Proxy](https://www.nuget.org/packages/AspNetCore.Proxy/): REST-API proxy.
+- [AspNetCore.Proxy](https://www.nuget.org/packages/AspNetCore.Proxy/): REST-API proxy.
 
-[xunit](https://www.nuget.org/packages/xunit/): Unit testing framework.
+- [xunit](https://www.nuget.org/packages/xunit/): Unit testing framework.
 
-[Moq](https://www.nuget.org/packages/moq/) Mocking framework.
-
-## General
-
-- For the backend to correctly proxy incoming HTTP requests to the SimaPro API and return the request results, it needs to receive valid SimaPro API credentials and base URL.
-	- In a hosting environment, these would be given by adding the following Key/Value Pairs to the environment variables:
-		- "BaseUrl": "https://apps.simapro.com/api/"
-		- "User": "[insert SimaPro User here]"
-		- "Password": "[insert SimaPro password here]"
-	- In a local environment, these will be added by including them as JSON Key/Value pairs in the secrets.json file of the backend project.
+- [Moq](https://www.nuget.org/packages/moq/) Mocking framework.
 
 
 # Build Process
@@ -114,7 +116,17 @@ Backend:
   * Run yarn install to install all used dependencies
   * Run yarn start to start the development server
 
-## Setup and start of the Backend 
+## Setup and start of the Backend
+
+### General
+- For the backend to correctly proxy incoming HTTP requests to the SimaPro API and return the request results, it needs to receive valid SimaPro API credentials and base URL.
+	- In a hosting environment, these would be given by adding the following Key/Value Pairs to the environment variables:
+		- "BaseUrl": "https://apps.simapro.com/api/"
+		- "User": "[insert SimaPro User here]"
+		- "Password": "[insert SimaPro password here]"
+	- In a local environment, these will be added by including them as JSON Key/Value pairs in the secrets.json file of the backend project.
+
+### Launching
  - It is recommended to launch the backend in Visual Studio via IIS Express. The launch settings can be found in the launchSettings.json file in the [/Properties](/backend/backend/properties) folder.
 - The launch settings specify the base URL for the REST-API of the backend. Currently these are "http://localhost:16294" (without SSL) and "https://localhost:44323" (with SSL).
 These are determined by the key/value pairs with the keys "applicationUrl" and "sslPort" in the launchSettings.json
@@ -122,13 +134,11 @@ These are determined by the key/value pairs with the keys "applicationUrl" and "
 - Once the Solution is running you can send requests to it via Postman, or use it to proxy incoming requests from the frontend. 
 
 
-## Debugging
-        TBD
 ## Testing
 
-Frontend:TBD
+Frontend: Unit tests will automatically be executed by the CI pipeline.
 
-Backend: Existing unit tests can be found, modified, and via the Test Project.
+Backend: Existing unit tests can be found, modified, and executed via the Test Project.
 
 ## CI/CD
 Frontend:
