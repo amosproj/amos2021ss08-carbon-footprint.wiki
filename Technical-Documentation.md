@@ -61,7 +61,7 @@ This code component diagram consists of two main nodes, which are the “web app
 | UI Design  | Figma  |   |
 | Front end  | JavaScript  | ES2015  |
 | Front end Framework  | React  |16.13.1   |
-|   |React native web    | 0.13.12  |
+|   |React.js | 16.13.1 |
 |   | HTML  |   |
 |   | CSS  |   |
 |   |  w3.css |  4.15.0 |
@@ -76,9 +76,9 @@ This code component diagram consists of two main nodes, which are the “web app
 
 The UI/UX design for the project is being done in Figma. This enables the developers to come up with different design prototypes and finalize the most attractive design before starting to work on the front end part of the website. 
 
-For the front end development React native framework is chosen as it enables the simultaneous creation of the web application and the mobile version at the same time.
+For the front end development ReactJS framework is chosen as it enables the simultaneous creation of the web application and the mobile version at the same time.
 
-Express Js is chosen for developing the back end components. This enables easy interaction between the front end and the back end components easily.
+.NET is chosen for developing the back end components. It enables easy interaction between the front end and the back end components.
 
 
 <!-- ---------------------------------------------  -->	
