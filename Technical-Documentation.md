@@ -61,7 +61,6 @@ This code component diagram consists of two main nodes, which are the “web app
 | UI Design  | Figma  |   |
 | Front end  | JavaScript  | ES2015  |
 | Front end Framework  | React  |16.13.1   |
-|   |React.js | 16.13.1 |
 |   | HTML  |   |
 |   | CSS  |   |
 |   |  w3.css |  4.15.0 |
