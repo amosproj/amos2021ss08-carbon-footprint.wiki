@@ -89,7 +89,7 @@ Once both the frontend and backend codes are running all the functionalities of 
 
 # 3 Workflow
 ## 3.1 Choosing products from categories 
-* Choose the category of product from the side navigation bar. The products/Services/Solutions under the chosen category can be selected from here.
+* Choose the category of product from the side navigation bar. The Products/Services/Solutions under the chosen category can be selected from here.
 
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/product%20categories.png]]
 
