@@ -72,12 +72,15 @@ SSH:
 
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Frontend%20code%20running.png]]
 
-* Navigate to the frontend folder and run the following commands.
+* run the following commands.
 ```  
-npm install
+cd frontend
+```
+```  
+yarn
 ```
 ```
-npm start
+yarn start
 ```
 This should build the code and open the project in the browser as shown below.
 (The landing and login page is still under development. The website will redirect to the “My Dashboard” page of the project which is also under development at this point in time.)
