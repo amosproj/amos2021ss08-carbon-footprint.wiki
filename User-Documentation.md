@@ -63,6 +63,11 @@ SSH:
 
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Backend%20code%20run.png]]
 
+* Please make also sure, that your NuGet Package settings reflect the following state:
+
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/NuGet%20Package%20Manager.png]]
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/NuGet%20Package%20Settings.png]]
+
 ### 2.2.2 Running Frontend Code 
 * Import the code into the visual studio code.
 
