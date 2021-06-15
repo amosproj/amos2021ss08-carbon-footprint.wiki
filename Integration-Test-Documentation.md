@@ -24,10 +24,9 @@ Both frontend and backend code should be running in the system. In order to know
 
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Tests/04_dashboard_closed_side_bar.png]]
 
-* 
+* Click on the "Categories", dropdown should open as shown here:
 
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Tests/05-dropdown.png]]
-
 
 * On clicking the generation, details of the generation page should be displayed.
 
@@ -53,22 +52,22 @@ Both frontend and backend code should be running in the system. In order to know
 
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Tests/11_Services.png]]
 
-* 
+* On selecting a product and a model , the impact results should be displayed. 
 
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Tests/12_Details.png]]
 
-* 
+* Click on the "X" on Sidebar to close it. Once this is done the sidebar should close and the details should be displayed at the screen center.
 
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Tests/16_details_closed_sidebar.png]]
 
-* 
+* Click on "Add" to compare the two scenarios. Click on "Export PDF" to download the results in the PDF format.
 
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Tests/13_Compare.png]]
 
-* 
+* Click on the "X" on Sidebar to close it. Once this is done the sidebar should close and the comparison should be displayed at the screen center. 
 
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Tests/15_Compare_closed_sidebar.png]]
 
-* 
+* Click on logout to exit the application.
 
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Tests/14_Logout.png]]
