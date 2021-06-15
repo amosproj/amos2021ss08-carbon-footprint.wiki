@@ -2,7 +2,7 @@
 
 ## Prerequisites:
 
-Both frontend and backend code should be running in the system. In order to know how to run the codes, please refer to the user documentation. 
+Both frontend and backend code should be running in the system. In order to know how to run the codes, please refer to the [User Documentation](https://github.com/amosproj/amos-ss2021-carbon-footprint/wiki/User-Documentation). 
 
 ## Testing procedure:
 
