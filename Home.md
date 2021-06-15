@@ -6,5 +6,6 @@ We are developing the entire system with [React](https://reactjs.org/) for the f
 1. [User Documentation](https://github.com/amosproj/amos-ss2021-carbon-footprint/wiki/User-Documentation)
 2. [Build/Deployment Documentation](https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/README.md)
 3. [Technical Documentation](https://github.com/amosproj/amos-ss2021-carbon-footprint/wiki/Technical-Documentation)
+4. [Integration Test Documentation](https://github.com/amosproj/amos-ss2021-carbon-footprint/wiki/Integration-Test-Documentation)
 
 
