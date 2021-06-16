@@ -1,5 +1,3 @@
-# _**Integration Test Documentation**_
-
 ## **Prerequisites**
 
 Both frontend and backend code should be running in the system. In order to know how to run the codes, please refer to the [User Documentation](https://github.com/amosproj/amos-ss2021-carbon-footprint/wiki/User-Documentation). 
