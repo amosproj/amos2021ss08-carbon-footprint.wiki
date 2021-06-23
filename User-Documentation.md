@@ -68,6 +68,12 @@ SSH:
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/NuGet%20Package%20Manager.png]]
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/NuGet%20Package%20Settings.png]]
 
+* Also, in your Visual Studio Installer make sure to install the following packages:
+
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/RequiredPackages-VSInstaller1.png]]
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/RequiredPackages-VSInstaller2.png]]
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/RequiredPackages-VSInstaller3.png]]
+
 ### 2.2.2 Running Frontend Code 
 * Import the code into the visual studio code.
 
