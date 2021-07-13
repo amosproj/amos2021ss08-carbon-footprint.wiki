@@ -47,9 +47,9 @@ The main component of this diagram is the “Visualization App”, which consist
 
 ### 4.2.2 Code Components
 
-![Diagram of the Code Components](https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/codeComponents.png?raw=true)
+![Diagram of the Code Components](https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/umlDiagram.jpg)
 
-This code component diagram consists of two main nodes, which are the “web application” and the “server”. The web application will interact with the server by HTTP protocol. The runtime environment of the web application is “Javascript”. CSS and HTML files will be deployed on web application to create the “user Interface”. “Bootstrap” as a framework will be also deployed on CSS. “Javascript” files will connect the web and server together and also define the logic of an app using a framework called “react native”. Node is a runtime environment for executing javascript code outside of a browser. With node, we can build a web server that responds to HTTP requests. Express is the framework for building restful APIs. MongoDB is a database management system for storing the data.
+This code component diagram consists of two main nodes, which are the “web application” and the “server”. The web application will interact with the server by HTTP protocol. The runtime environment of the web application is “Javascript”. CSS and HTML files will be deployed on the web applications to create the “user Interface”. “Bootstrap” as a framework will be also deployed on CSS. “Javascript” files will connect the web and server together and also define the logic of an app using a framework called “react native”. Node is a runtime environment for executing javascript code outside of a browser. With node, we can build a web server that responds to HTTP requests. Express is the framework for building restful APIs. MongoDB is a database management system for storing data.
 
 # 5. Technology Overview
 ## 5.1 Technology Stack
@@ -73,11 +73,11 @@ This code component diagram consists of two main nodes, which are the “web app
 
 ## 5.2 Technology Summary
 
-The UI/UX design for the project is being done in Figma. This enables the developers to come up with different design prototypes and finalize the most attractive design before starting to work on the front end part of the website. 
+The UI/UX design for the project is being done in Figma. This enables the developers to come up with different design prototypes and finalize the most attractive design before starting to work on the front-end part of the website. 
 
-For the front end development ReactJS framework is chosen as it enables the simultaneous creation of the web application and the mobile version at the same time.
+For the front-end development, the ReactJS framework is chosen as it enables the simultaneous creation of the web application and the mobile version at the same time.
 
-.NET is chosen for developing the back end components. It enables easy interaction between the front end and the back end components.
+.NET is chosen for developing the back-end components. It enables easy interaction between the front end and the back end components.
 
 
 <!-- ---------------------------------------------  -->	
