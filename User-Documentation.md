@@ -8,20 +8,22 @@
 - [3 Workflow](#3-workflow)
   * [3.1 LogIn and LogOut](#31-LogIn-and-LogOut)
   * [3.2 Choose the required Product/Solution/Service from the required category](#32-Choose-the-required-ProductSolutionService-from-the-required-category)
-  * [3.3 Visualization of Impact data ](#33-Visualization-of-Impact-data )
+  * [3.3 Visualization of Impact data](#33-Visualization-of-Impact-data)
+- [4 Known Error Data Base](#4-Known-Error-Data-Base)
+
 
 
 ***
 
-# 1 Introduction
-## 1.1 Scope and Purpose
+# _**1 Introduction**_
+## _**1.1 Scope and Purpose**_
 Carbon footprint is a research subject that is active in recent years.  The goal of this project is to furnish support to our users by providing a tool for them to visualize their solutions and to help them speed up their business while meeting global challenges such as urbanization, demographic change, climate change, and resource scarcity.
 
 This document helps to run and navigate through the application.
 
 
-# 2 Process Overview
-## 2.1 Software tools requirements
+# _**2 Process Overview**_
+## _**2.1 Software tools requirements**_
 
 Frontend Tools:
 Visual Studio Code
@@ -32,7 +34,7 @@ Backend Tools:
 Visual Studio
 
 
-## 2.2 Running the code
+## _**2.2 Running the code**_
 
 Import the project code from the GitHub repository:
 
@@ -45,7 +47,7 @@ SSH:
 
 
 
-### 2.2.1 Running Backend code
+### _**2.2.1 Running Backend code**_
 * In your Visual Studio Installer make sure to install the following packages:
 
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/RequiredPackages-VSInstaller1.png]]
@@ -79,7 +81,7 @@ SSH:
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/NuGet%20Package%20Settings.png]]
 
 
-### 2.2.2 Running Frontend Code 
+### _**2.2.2 Running Frontend Code **_
 * Import the code into the visual studio code.
 
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Frontend%20code%20import.png]]
@@ -112,8 +114,8 @@ Access the application with the below URL:
 Once both the frontend and backend codes are running all the functionalities of the website can be accessed.
 
 
-# 3 Workflow
-## 3.1 LogIn and LogOut
+# _**3 Workflow**_
+## _**3.1 LogIn and LogOut**_
 
 * Enter the registered Username and Password to log in to the application.
 
@@ -136,13 +138,13 @@ At this point in time 'User Login Management' is not implemented. (Work in progr
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/03_My_Dashboard.png]]
 
 
-* Click on 'Logout' from the Side bar to log out the user.
+* Click on 'Logout' from the Sidebar to log out the user.
 
 
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/15_Logout.png]]
 
 
-## 3.2 Choose the required Product/Solution/Service from the required category.
+## _**3.2 Choose the required Product/Solution/Service from the required category.**_
  
 * Choose the category of product from the side navigation bar. The Products/Services/Solutions under the chosen category can be selected from here.
 
@@ -168,7 +170,7 @@ At this point in time 'User Login Management' is not implemented. (Work in progr
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/10_Search.png]]
 
 
-## 3.3 Visualization of Impact data 
+## _**3.3 Visualization of Impact data**_
 
 * When a product is chosen by default the calculation results of the baseline scenario of the product will be loaded on the details page. The different scenarios of the chosen product can be compared using the dropdown in the details page. Once the results are received from the backend the data will be displayed on the details page.
 
@@ -196,3 +198,11 @@ At this point in time 'User Login Management' is not implemented. (Work in progr
 
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/13_Comparision.png]]
 
+
+## _**4 Known Error Data Base**_
+
+S.No|Error|Reason|Work around
+*---*|*---*|*---*|*---*
+1|API call returns an error with status 400| There are no preset calculation settings for the project in SimaPro API.| Contact System administrator to add the data in the SimaPro Application.
+2|API call returns an error with status 502| Multiple API calls were made to the API before the calculation data for the previous call was returned.| Restart both frontend and backend.
+3|APi call returns an error with status 401| User credentials are given in the backend User Secrets not correct| Please verify the credentials at the backend.
