@@ -9,68 +9,89 @@ Make sure that the Colour Schema, Font Style is the same all across the applicat
 The page should be scrollable at every level. 
 The application is responsive across all the devices.`
 
-* Load the UI http://localhost:3000/
+* Load the UI http://127.0.0.1:3000/
+## _**LogIn and LogOut**_
 
-* Login page should be loaded as shown below:
+* Enter the registered Username and Password to log in to the application.
+
+
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/02_Login_Page.png]]
+
+
+* Click on 'Forget Password' to receive a link to reset the password.
+
+
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/16_ForgotPassword.png]]
+
+
+At this point in time 'User Login Management' is not implemented. (Work in progress)
+
+
+* Once the user clicks on login. The User is redirected to the "My Dashboard" page.
+
+
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/03_My_Dashboard.png]]
+
+
+* Click on 'Logout' from the Sidebar to log out the user.
+
+
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/15_Logout.png]]
+
+
+## _**Choose the required Product/Solution/Service from the required category.**_
  
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Tests/01_login.png]]
+* Choose the category of product from the side navigation bar. The Products/Services/Solutions under the chosen category can be selected from here.
 
-* Enter login name and password and click on submit.
 
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Tests/02_login_action.png]]
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/04_Generation.png]]
 
-* This redirects to the dashboard as shown below. We can see the login, timestamp, and User Details in the console:
 
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Tests/03_dashboard.png]]
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/05_Transmission.png]]
 
-* Click on the "X" on Sidebar to close it. Once this is done the sidebar should close and the dashboard should be displayed at the screen center.
 
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Tests/04_dashboard_closed_side_bar.png]]
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/06_IndustrialApplications.png]]
 
-* Click on the "Categories", the dropdown should open as shown here:
 
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Tests/05-dropdown.png]]
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/07_Products.png]]
 
-* On clicking the "**Generation**", details of the generation page should be displayed.
 
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Tests/06_Generation.png]]
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/08_Solutions.png]]
 
-* On clicking the "**Transmission**", details of the transmission page should be displayed.
 
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Tests/07_transmission.png]]
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/09_Services.png]]
 
-* On clicking the "**Industrial Applications**", details of the industrial applications page should be displayed.
 
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Tests/08_Industrial_Applications.png]]
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/10_Search.png]]
 
-* Click on "**Products**" under generation/transmission/industrial applications, the list of products with model names as a drop-down should be loaded. If there are no models for a product, a drop-down should not be displayed.
 
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Tests/09_model.png]]
+## _**Visualization of Impact data**_
 
-* Click on "**Services**" under generation/transmission/industrial applications, the list of services with model names as a drop-down should be loaded. If there are no models for a product, a drop-down should not be displayed.
+* When a product is chosen by default the calculation results of the baseline scenario of the product will be loaded on the details page. The different scenarios of the chosen product can be compared using the dropdown in the details page. Once the results are received from the backend the data will be displayed on the details page.
 
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Tests/11_Services.png]]
+(Since there is no calculation data for the baseline scenario. The details page in the below screenshot does not display any data.)
 
-* Click on "**Solutions**" under generation/transmission/industrial applications, the list of solutions with model names as a drop-down should be loaded. If there are no models for a product, a drop-down should not be displayed.
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/11_Details_page.png]]
 
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Tests/10_Solutions.png]]
 
-* On selecting a product and a model, the impact results should be displayed. 
+**(The details page for another product.)**
 
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Tests/12_Details.png]]
 
-* Click on the "X" on Sidebar to close it. Once this is done the sidebar should close and the impact results should be displayed at the screen center. Click on "Add" to compare the two scenarios. Click on "Export PDF" to download the results in PDF format.
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/14_DetailsPage_4.png]]
 
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Tests/16_details_closed_sidebar.png]]
 
-* Click on "Export PDF" to download the results in PDF format.
+*Click on "Export" to export the calculation result as a .docx file.
 
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Tests/13_Compare.png]]
+  
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/12_Details_page_2.png]]
 
-* Click on the "X" on Sidebar to close it. Once this is done the sidebar should close and the comparison result should be displayed at the screen center. 
 
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Tests/15_Compare_closed_sidebar.png]]
+* Click on “Add” to compare the impact results of the two models. Choose the two scenarios that need to be compared from the drop-down.
 
-* Click on logout to exit the application.
 
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Tests/14_Logout.png]]
+**(Since there is no calculation data for the baseline scenario. The details page in the below screenshot does not display any data.)**
+
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/13_Comparision.png]]
+
+*Please verify the [Known Error DataBase](https://github.com/amosproj/amos-ss2021-carbon-footprint/wiki/User-Documentation/_edit#4-Known-Error-Data-Base) to verify the known errors.
+
