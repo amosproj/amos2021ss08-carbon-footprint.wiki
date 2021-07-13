@@ -201,8 +201,8 @@ At this point in time 'User Login Management' is not implemented. (Work in progr
 
 ## _**4 Known Error Data Base**_
 
-S.No|Error|Reason|Work around
-*---*|*---*|*---*|*---*
-1|API call returns an error with status 400| There are no preset calculation settings for the project in SimaPro API.| Contact System administrator to add the data in the SimaPro Application.
-2|API call returns an error with status 502| Multiple API calls were made to the API before the calculation data for the previous call was returned.| Restart both frontend and backend.
-3|APi call returns an error with status 401| User credentials are given in the backend User Secrets not correct| Please verify the credentials at the backend.
+|S.No|Error|Reason|Work around|
+|---|---|---|---|
+|1|API call returns an error with status 400| There are no preset calculation settings for the project in SimaPro API.| Contact System administrator to add the data in the SimaPro Application.|
+|2|API call returns an error with status 502| Multiple API calls were made to the API before the calculation data for the previous call was returned.| Restart both frontend and backend.|
+|3|APi call returns an error with status 401| User credentials are given in the backend User Secrets not correct| Please verify the credentials at the backend.|
