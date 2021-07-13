@@ -6,9 +6,12 @@
     + [2.2.1 Running Backend code](#221-running-backend-code)
     + [2.2.2 Running Frontend Code](#222-running-frontend-code)
 - [3 Workflow](#3-workflow)
-  * [3.1 Choosing products from categories](#31-choosing-products-from-categories)
-  * [3.2 Comparing models of a product](#32-comparing-models-of-a-product)
+  * [3.1 LogIn and LogOut](#31-LogIn-and-LogOut)
+  * [3.2 Choose the required Product/Solution/Service from the required category](#32-Choose-the-required-ProductSolutionService-from-the-required-category)
+  * [3.3 Visualization of Impact data ](#33-Visualization-of-Impact-data )
 
+
+***
 
 # 1 Introduction
 ## 1.1 Scope and Purpose
@@ -31,7 +34,7 @@ Visual Studio
 
 ## 2.2 Running the code
 
-Import the project code from GitHub repository:
+Import the project code from the GitHub repository:
 
 Source:
 HTTPS:
@@ -81,7 +84,7 @@ SSH:
 
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Frontend%20code%20import.png]]
 
-* Open new terminal
+* Open a new terminal
 
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Frontend%20code%20running.png]]
 
@@ -96,27 +99,100 @@ yarn
 yarn start
 ```
 This should build the code and open the project in the browser as shown below.
-(The landing and login page is still under development. The website will redirect to the “My Dashboard” page of the project which is also under development at this point in time.)
 
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Frontend%20page%20load.png]]
+Access the application with the below URL:
+
+
+`http://127.0.0.1:3000/`
+
+
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/01_Landing_page.png]]
+
 
 Once both the frontend and backend codes are running all the functionalities of the website can be accessed.
 
 
 # 3 Workflow
-## 3.1 Choosing products from categories 
+## 3.1 LogIn and LogOut
+
+* Enter the registered Username and Password to log in to the application.
+
+
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/02_Login_Page.png]]
+
+
+* Click on 'Forget Password' to receive a link to reset the password.
+
+
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/16_ForgotPassword.png]]
+
+
+At this point in time 'User Login Management' is not implemented. (Work in progress)
+
+
+* Once the user clicks on login. The User is redirected to the "My Dashboard" page.
+
+
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/03_My_Dashboard.png]]
+
+
+* Click on 'Logout' from the Side bar to log out the user.
+
+
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/15_Logout.png]]
+
+
+## 3.2 Choose the required Product/Solution/Service from the required category.
+ 
 * Choose the category of product from the side navigation bar. The Products/Services/Solutions under the chosen category can be selected from here.
 
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/product%20categories.png]]
 
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/product%20category%20page.png]]
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/04_Generation.png]]
 
-## 3.2 Comparing models of a product
 
-* The different models of a specific model can be compared using the Details module. The results can be visualized and can be exported as a PDF (work under progress) from here.
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/05_Transmission.png]]
 
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Product%20selection.png]]
 
-* Click on “compare” to compare the emissions of the two models. Choose the two models that need to be compared from the drop-down.
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/06_IndustrialApplications.png]]
 
-[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Product%20compare.png]]
+
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/07_Products.png]]
+
+
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/08_Solutions.png]]
+
+
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/09_Services.png]]
+
+
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/10_Search.png]]
+
+
+## 3.3 Visualization of Impact data 
+
+* When a product is chosen by default the calculation results of the baseline scenario of the product will be loaded on the details page. The different scenarios of the chosen product can be compared using the dropdown in the details page. Once the results are received from the backend the data will be displayed on the details page.
+
+(Since there is no calculation data for the baseline scenario. The details page in the below screenshot does not display any data.)
+
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/11_Details_page.png]]
+
+
+**(The details page for another product.)**
+
+
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/14_DetailsPage_4.png]]
+
+
+*Click on "Export" to export the calculation result as a .docx file.
+
+  
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/12_Details_page_2.png]]
+
+
+* Click on “Add” to compare the impact results of the two models. Choose the two scenarios that need to be compared from the drop-down.
+
+
+**(Since there is no calculation data for the baseline scenario. The details page in the below screenshot does not display any data.)**
+
+[[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/13_Comparision.png]]
+
