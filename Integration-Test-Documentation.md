@@ -93,5 +93,5 @@ At this point in time 'User Login Management' is not implemented. (Work in progr
 
 [[https://github.com/amosproj/amos-ss2021-carbon-footprint/blob/main/wiki-images/Documentation/13_Comparision.png]]
 
-*Please verify the [Known Error DataBase](https://github.com/amosproj/amos-ss2021-carbon-footprint/wiki/User-Documentation/_edit#4-Known-Error-Data-Base) to verify the known errors.
+*Please verify the [Known Error DataBase](https://github.com/amosproj/amos-ss2021-carbon-footprint/wiki/User-Documentation#4-known-error-data-base) in case any errors occur.
 
